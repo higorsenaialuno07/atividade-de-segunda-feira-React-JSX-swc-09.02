@@ -1,0 +1,44 @@
+.pagina-inicio {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.paginadotitulo {
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 16px;
+    color: #222;
+}
+
+.paragrafo {
+    font-size: 1.1rem;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.subtitulo {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #333;
+}
+
+.listadeinteresses {
+    list-style: none;
+    padding: 0;
+}
+
+.listadeinteresses li {
+    background: #f5f7fa;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #444;
+}
